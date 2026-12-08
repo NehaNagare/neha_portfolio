@@ -84,6 +84,14 @@ export default function App() {
       <button className="menu-toggle" aria-label="Toggle navigation" onClick={() => setMenuOpen(!menuOpen)}>{menuOpen ? <X/> : <Menu/>}</button>
     </header>
 
+    <a
+  href="src/Neha_Resume.pdf"
+  download="Neha_Resume.pdf"
+  className="btn btn-primary"
+>
+  <span>Download Resume</span>
+</a>
+
     <main>
       <section id="home" className="hero section-wrap">
         <motion.div className="hero-copy" initial="hidden" animate="visible" variants={{ visible: { transition: { staggerChildren: 0.12 } } }}>
@@ -99,7 +107,7 @@ export default function App() {
           <motion.div variants={reveal} className="social-row">
             <a href="https://github.com/NehaNagare" target="_blank" rel="noreferrer" aria-label="GitHub"><Github size={18}/></a>
             <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer" aria-label="LinkedIn"><Linkedin size={18}/></a>
-            <span className="social-divider" /><span className="location"><MapPin size={14}/> Pune, India</span>
+            <span className="social-divider" /><span className="location"><MapPin size={14}/>Indapur,Maharashtra, India</span>
           </motion.div>
         </motion.div>
         <motion.div className="hero-visual" initial={{ opacity: 0, scale: .92, rotate: 2 }} animate={{ opacity: 1, scale: 1, rotate: 0 }} transition={{ duration: .8, delay: .25 }}>
@@ -137,11 +145,22 @@ export default function App() {
           </motion.div>
           <div className="about-side">
             <motion.div className="info-card glass-panel" variants={reveal} initial="hidden" whileInView="visible" viewport={{ once: true }}>
-              <GraduationCap size={21}/><div><span className="info-label">EDUCATION</span><h4>B.E. Computer Engineering</h4><p>Indraprastha College of Engineering</p><small>First Class with Distinction</small></div>
+              <GraduationCap size={21}/><div><span className="info-label">EDUCATION</span><h4>B.E. Computer Engineering</h4><p>SB Patil College of Engineering Indapur</p><small>First Class with Distinction</small></div>
             </motion.div>
+
+           <motion.div className="info-card glass-panel" variants={reveal} initial="hidden" whileInView="visible" viewport={{ once: true }}>
+              <GraduationCap size={21}/><div><span className="info-label">EDUCATION</span><h4>Diploma in Computer Engineering</h4><p>VP College Indapur</p><small>First Class with Distinction</small></div>
+            </motion.div>
+
             <motion.div className="info-card glass-panel" variants={reveal} initial="hidden" whileInView="visible" viewport={{ once: true }}>
               <BriefcaseBusiness size={21}/><div><span className="info-label">INTERN</span><h4>Full Stack Java Development</h4><p>The Kiran Academy</p><small>Java · J2EE · SQL</small></div>
             </motion.div>
+
+
+<motion.div className="info-card glass-panel" variants={reveal} initial="hidden" whileInView="visible" viewport={{ once: true }}>
+              <BriefcaseBusiness size={21}/><div><span className="info-label">INTERN</span><h4>AWS</h4><p>Rajavi Technologies</p><small>EC2 · S3 · RDS</small></div>
+            </motion.div>
+
             <motion.div className="mini-stat glass-panel" variants={reveal} initial="hidden" whileInView="visible" viewport={{ once: true }}>
               <div><strong>03</strong><span>Projects showcased</span></div><div className="stat-separator"/><div><strong>12+</strong><span>Core technologies</span></div>
             </motion.div>
